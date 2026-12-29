@@ -77,7 +77,7 @@ fn str_slice() {
   let s = "Hello, world!"; // s here is a string literal, it is immutable, it is of type &str
 }
 
-fn first_words(s: &str) -> &str {
+fn first_words(s: str) -> &str {
   let bytes = s.as_bytes();
   for (i, &item) in bytes.iter().enumerate() {
     if item == b' ' {
